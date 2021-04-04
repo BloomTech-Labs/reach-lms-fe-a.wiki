@@ -1,3 +1,3 @@
-- Info
+- [Home](https://github.com/Lambda-School-Labs/reach-lms-fe-a/wiki/)
 - Technical
   - [The `RestEntity` Component and How to Use It](https://github.com/Lambda-School-Labs/reach-lms-fe-a/wiki/The-%60RestEntity%60-Component-and-How-to-Use-It#the-restentity-component-and-how-to-use-it)
