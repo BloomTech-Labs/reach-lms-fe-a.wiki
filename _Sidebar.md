@@ -1,0 +1,3 @@
+- Info
+- Technical
+  - The `RestEntity` Component and How to Use It
